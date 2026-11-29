@@ -12,7 +12,8 @@ You may also find these useful (one-click to download all [here](https://drive.g
 • [Video Color Match](https://github.com/pftq/VideoColorMatch) (correcting color grading drift)\
 • [Video Mask](https://github.com/pftq/Video-Mask) (mask, sync, color-correct, and merge changes in one tool)\
 • [Video Splicer](https://github.com/pftq/Video-Splicer) (trim or join MP4s without re-encoding)\
-• [Screencaps Generator](https://github.com/pftq/Screencaps-Generator) (smart screencaps selection + gallery grid sheet)
+• [Screencaps Generator](https://github.com/pftq/Screencaps-Generator) (smart screencaps selection + gallery grid sheet)\
+• [Video Player](https://github.com/pftq/Video-Player) (extremely fast, no bloat, stripped-down from other tools)
 
 
 https://github.com/user-attachments/assets/b3c5dd24-5d52-4a02-940a-746f75e224be
